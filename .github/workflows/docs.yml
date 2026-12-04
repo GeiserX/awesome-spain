@@ -25,6 +25,7 @@ on:
     paths:
       - 'docs/**'
       - 'zensical.toml'
+      - 'overrides/**'
       - '.github/workflows/docs.yml'
       - '.github/scripts/site-check.py'
       # docs/index.md includes README.md: every merged entry rebuilds the site.
