@@ -2,6 +2,7 @@
   <img src="https://raw.githubusercontent.com/GeiserX/awesome-spain/main/docs/images/banner.svg" alt="Awesome Spain">
   <br><br>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
+  <a href="https://owndata.club/projects/awesome-lists/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"></a>
   <br><br>
   <p>Una selección de software open source que da soporte específico a España, sus administraciones, instituciones y servicios públicos.</p>
   <p>307 proyectos en 36 categorías. Se retiran los proyectos archivados, borrados, abandonados, sustituidos, fuera de criterio o que han dejado de funcionar; cada uno queda en <a href="https://github.com/GeiserX/awesome-spain/blob/main/DELETED.md">DELETED.md</a> con su motivo. Búscalos en <a href="https://geiserx.github.io/awesome-spain/">geiserx.github.io/awesome-spain</a>.</p>
