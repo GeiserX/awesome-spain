@@ -4,7 +4,7 @@ Awesome Spain es gratuito y de código abierto, mantenido por un único desarrol
 
 ## Alojamiento
 
-**Publicidad.** Los enlaces de esta tabla son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
+**Nota.** Los enlaces de esta tabla son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
 
 | Proveedor | Útil para | Qué obtienes |
 |---|---|---|
