@@ -56,4 +56,8 @@ hide:
 - Los proyectos retirados quedan en [DELETED.md](https://github.com/GeiserX/awesome-spain/blob/main/DELETED.md) con su motivo, para no volver a añadirlos por error.
 - La integración continua comprueba el formato, el orden alfabético y las insignias en cada cambio ([awesome-lint-extra](https://github.com/GeiserX/awesome-lint-extra)). Cada mes se revisan los enlaces rotos que encuentra lychee y cada trimestre se buscan repos recién archivados. La guía de los mantenedores es [MAINTENANCE.md](https://github.com/GeiserX/awesome-spain/blob/main/MAINTENANCE.md).
 
+## Apoya este proyecto
+
+Awesome Spain es gratuito y está mantenido por un único desarrollador. Puedes ver cómo apoyar el proyecto — ofertas de alojamiento, CashPilot y patrocinio directo — en [Apoya este proyecto](support.md).
+
 --8<-- "README.md:lista"
