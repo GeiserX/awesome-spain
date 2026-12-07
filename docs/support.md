@@ -15,7 +15,7 @@ Consulta todas las ofertas y formas de apoyar los proyectos de GeiserX en [geise
 
 ## CashPilot
 
-[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes y muestra lo que gana cada una. Lo que genera depende de tu país, tu proveedor de internet y tu hardware, y en muchos equipos es poco. Sus enlaces de registro son enlaces de referido, así que usar CashPilot también apoya estos proyectos.
+[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes y muestra lo que gana cada una. Lo que genera depende de tu país, tu proveedor de internet y tu hardware. Sus enlaces de registro son enlaces de referido, así que usar CashPilot también apoya estos proyectos.
 
 ## Apoyo directo
 
