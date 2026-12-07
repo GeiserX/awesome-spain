@@ -8,8 +8,8 @@ Awesome Spain es gratuito y de código abierto, mantenido por un único desarrol
 
 | Proveedor | Útil para | Qué obtienes |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | un VPS Linux listo para Docker donde alojar tus servicios | 20 % de descuento en tu primer plan (código `ZETQINFOOMAB`) |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | desplegar aplicaciones gestionadas sin mantener un servidor | 20 $ de crédito inicial |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | un VPS Linux listo para Docker donde alojar tus servicios | hasta un 20 % de descuento en tu primer plan de 12 meses o más (código `ZETQINFOOMAB`) |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | desplegar aplicaciones gestionadas sin mantener un servidor | 20 $ de crédito al pasar a un plan de pago |
 
 Consulta todas las ofertas de afiliado y formas de apoyar los proyectos de GeiserX en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
