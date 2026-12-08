@@ -8,6 +8,7 @@ Herramientas y descuentos que encajan con los proyectos de Awesome Spain, desde 
 |---|---|---|
 | [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | Un VPS Linux listo para Docker donde autoalojar los servicios de la lista | **Hasta un 20 % de descuento** para nuevos clientes en su primer plan de 12 meses o más (código `ZETQINFOOMAB`) |
 | [Railway](https://railway.com?referralCode=QfZlHJ) | Desplegar un servicio de la lista como contenedor gestionado, sin servidor que mantener | **20 $ de crédito** para nuevos usuarios que se registren desde el enlace y pasen a un plan de pago |
+| [Cloudways](https://www.cloudways.com/en/?id=2241032) | Alojamiento gestionado en DigitalOcean, Vultr, AWS o Google Cloud para los proyectos de la lista en WordPress, PHP o Laravel | — |
 
 ## Proyectos relacionados
 
