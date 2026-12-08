@@ -21,6 +21,7 @@ limpieza-2026-09.tsv
 """
 nav = [
   { "Awesome Spain" = "index.md" },
+  { "Herramientas y descuentos" = "tools.md" },
 ]
 
 [project.validation]
