@@ -89,9 +89,9 @@ Respuesta al cerrar, en pocas líneas y sin pedir estrella:
 
 > Gracias por la propuesta. La cierro porque el repositorio todavía no llega al mínimo de la lista: 5 estrellas y 3 meses de historia. Lo que falta: <las estrellas, la historia o las dos cosas>. Hoy tiene <N> estrellas y su primer commit es del <fecha>. Cuando llegue al mínimo, vuelve a mandarlo y lo miro.
 
-Si no ha habido actividad en los últimos 12 meses, indica la fecha del último commit.
+Si no hubo actividad en los últimos 12 meses antes de abrir la PR, indica la fecha del último commit anterior a la propuesta.
 
-> Gracias por la propuesta. La cierro porque no hay ningún commit en la rama por defecto en los últimos 12 meses. El último es del <fecha>. Cuando se retome el proyecto, vuelve a mandarlo y lo miro.
+> Gracias por la propuesta. La cierro porque cuando abriste la PR el <fecha> no había ningún commit en la rama por defecto en los últimos 12 meses. El último hasta entonces era del <fecha>. Si el proyecto ya cumple el mínimo, vuelve a mandarlo y lo miro.
 
 Si el motivo es que copia los datos de otro sitio sin el código que los genera, dilo en su lugar:
 
