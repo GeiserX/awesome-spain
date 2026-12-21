@@ -24,6 +24,10 @@ https://www.policia.es/
 # navegador reciben 200. Comprobado a mano el 2026-10-10.
 https://www.holded.com/
 
+# datos.gob.es corta el HTTP/2 de lychee («HTTP/2 protocol error»); curl y un
+# navegador reciben 200 (redirige a /es/). Comprobado a mano el 2026-12-21.
+^https://datos\.gob\.es/$
+
 # Movidos aquí desde los --exclude del antiguo trabajo links de main.yml, para
 # que las dos comprobaciones de enlaces se salten los mismos hosts.
 img\.shields\.io
