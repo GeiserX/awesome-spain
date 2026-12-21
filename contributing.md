@@ -9,10 +9,10 @@ Gracias por tu interés en contribuir. Esta selección crece gracias a la comuni
 - Asegúrate de que el proyecto es **open source** y tiene un repositorio público.
 - El proyecto debe **dar soporte específico a España** o incluir funcionalidades relevantes para usuarios en España.
 - El repositorio debe tener **al menos 5 estrellas y 3 meses de historia**. Solo el software de organismos oficiales está exento de estos dos requisitos.
-- En todos los casos debe haber **un commit en la rama por defecto en los últimos 12 meses**. Si no se cumple el mínimo, cerramos la PR sin revisión. Puedes volver a proponer el proyecto cuando lo cumpla.
+- Al abrir una PR para añadir un proyecto, debe haber **un commit en la rama por defecto en los últimos 12 meses**. Si no se cumple el mínimo, cerramos la PR sin revisión. Puedes volver a proponer el proyecto cuando lo cumpla.
 - No se admiten proyectos con solo uno o dos commits del mismo día ni copias de datos de otra web sin el código que los genera.
 - El proyecto debe **funcionar hoy** y no estar archivado. Si consume un servicio español, que siga funcionando contra él; si no consume ninguno (un validador de DNI, un lector de cuadernos AEB, un dataset), que su lógica o sus datos sigan siendo correctos.
-- **Qué se retira**. Retiramos los repositorios archivados o desaparecidos, los proyectos que ya no funcionan y los que sirven a sistemas retirados, aunque sean oficiales. Si otra entrada mantenida de la lista hace lo mismo, la anterior pasa a `DELETED.md` con el enlace a su sucesora.
+- **Qué se retira**. Retiramos los repositorios archivados, en solo lectura o desaparecidos, los proyectos que ya no funcionan y los que sirven a sistemas retirados, aunque sean oficiales. Si otra entrada mantenida de la lista hace lo mismo, la anterior pasa a `DELETED.md` con el enlace a su sucesora.
 - Si no hay ningún commit en la rama por defecto en los últimos 12 meses, retiramos la entrada salvo en dos casos que solo se aplican a proyectos ya incluidos.
   - Lo publica un organismo oficial y sigue dando soporte a un sistema en servicio.
   - Tiene uso extendido (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), hemos comprobado que funciona hoy y ninguna entrada mantenida de la lista hace lo mismo.

@@ -17,7 +17,7 @@ Ver `AGENTS.md` para los criterios detallados, zonas grises y temas prohibidos.
 
 ## Revisar PRs
 
-1. Comprobar el **mínimo para entrar**. Se piden 5 estrellas, 3 meses de historia y un commit en la rama por defecto en los últimos 12 meses. Los organismos oficiales solo están exentos de las estrellas y los 3 meses de historia. No se admiten volcados. Si no cumple el mínimo, cerrar la PR sin más revisión (ver `CLAUDE.md`).
+1. Para las altas, comprobar el **mínimo para entrar** en la fecha de apertura de la PR. Se piden 5 estrellas, 3 meses de historia y un commit en la rama por defecto en los últimos 12 meses. Los organismos oficiales solo están exentos de las estrellas y los 3 meses de historia. No se admiten volcados. Si no cumple el mínimo, cerrar la PR sin más revisión (ver `CLAUDE.md`).
 2. Comprobar que el proyecto **da soporte específico a España** (no simplemente que el autor es español).
 3. Verificar que la PR incluye la **URL del servicio o institución de España** que el proyecto soporta.
 4. Comprobar formato: entrada simple, orden alfabético, descripción en español que empieza en mayúscula y termina con punto.
@@ -34,7 +34,7 @@ Ver `AGENTS.md` para los criterios detallados, zonas grises y temas prohibidos.
 
 ## Añadir entradas como mantenedor
 
-1. Añadir la entrada simple en la sección correcta, en orden alfabético.
+1. Comprobar el mismo mínimo que en una PR de alta, incluido un commit en la rama por defecto en los 12 meses anteriores al alta. Añadir la entrada simple en la sección correcta, en orden alfabético.
 2. Ejecutar el pipeline de insignias:
    ```bash
    bash scripts/gather-metadata.sh
@@ -71,7 +71,7 @@ Si el repo aún no tiene `DELETED.md`, crearlo con las secciones anteriores la p
 ## Mantenimiento periódico
 
 - **Semanal:** una comprobación compartida por todas las listas revisa cada lunes todos los enlaces del README desde España (muchas webs oficiales no responden a los runners de GitHub) y mantiene abierta una sola issue «Dead links» con los que siguen fallando en una segunda pasada cinco minutos después. Corregir esos enlaces. Un enlace caído no demuestra por sí solo que el proyecto esté roto. Si un enlace no tiene arreglo, su entrada se revisa con los criterios de «Permanencia» de `CLAUDE.md`. Si hay que retirarla, entra en una propuesta de retirada, que Sergio aprueba antes de moverla a `DELETED.md`. La issue se cierra sola en la siguiente ejecución limpia.
-- **Trimestral:** Listar las entradas archivadas y las que no tengan ningún commit en la rama por defecto en los últimos 12 meses. Aplicar «Permanencia» de `CLAUDE.md`. Retirar las archivadas, desaparecidas, rotas, sustituidas por otra entrada mantenida o ligadas a un sistema retirado. De las demás sin actividad, conservar solo las que cumplan una de estas dos condiciones.
+- **Trimestral:** Listar las entradas archivadas y las que no tengan ningún commit en la rama por defecto en los últimos 12 meses. Aplicar «Permanencia» de `CLAUDE.md`. Retirar las archivadas, en solo lectura, desaparecidas, rotas, sustituidas por otra entrada mantenida o ligadas a un sistema retirado. De las demás sin actividad, conservar solo las que cumplan una de estas dos condiciones.
   - Las publica un organismo oficial y siguen dando soporte a un sistema en servicio.
   - Tienen uso extendido (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), se ha comprobado que funcionan hoy y ninguna entrada mantenida de la lista hace lo mismo.
 

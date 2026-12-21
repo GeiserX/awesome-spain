@@ -53,7 +53,7 @@ Las insignias se generan automáticamente con `scripts/transform-readme.py`. Par
 
 ## Mínimo para entrar: rechazo directo
 
-La lista recoge software con recorrido. Se cierra la PR sin más revisión si, el día en que se abre, el repositorio cumple **cualquiera** de estas condiciones.
+La lista recoge software con recorrido. Se cierra una PR de alta sin más revisión si, el día en que se abre, el repositorio cumple **cualquiera** de estas condiciones.
 
 - Tiene **menos de 5 estrellas**.
 - Tiene **menos de 3 meses**. Cuenta la fecha del primer commit; si el autor lo movió desde otro repositorio, cuenta la del original.
