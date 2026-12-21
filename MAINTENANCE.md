@@ -17,7 +17,7 @@ Ver `AGENTS.md` para los criterios detallados, zonas grises y temas prohibidos.
 
 ## Revisar PRs
 
-1. Comprobar el **mínimo para entrar**: 5 estrellas y 3 meses de historia, y que no sea un volcado. Si no llega, se cierra sin más revisión (ver `CLAUDE.md`). El software de organismos oficiales queda exento.
+1. Comprobar el **mínimo para entrar**. Se piden 5 estrellas, 3 meses de historia y un commit en la rama por defecto en los últimos 12 meses. Los organismos oficiales solo están exentos de las estrellas y los 3 meses de historia. No se admiten volcados. Si no cumple el mínimo, cerrar la PR sin más revisión (ver `CLAUDE.md`).
 2. Comprobar que el proyecto **da soporte específico a España** (no simplemente que el autor es español).
 3. Verificar que la PR incluye la **URL del servicio o institución de España** que el proyecto soporta.
 4. Comprobar formato: entrada simple, orden alfabético, descripción en español que empieza en mayúscula y termina con punto.
@@ -64,14 +64,19 @@ Las entradas nunca se borran sin más del README. Se mueven a `DELETED.md` en la
 | Autor confirmó abandono y ya no funciona | Abandonados |
 | No cumple criterios de inclusión | Eliminados por no ser específicos de España |
 | Sustituido por otro proyecto | Reemplazados (enlazar sucesor) |
-| Roto, viejo sin reputación que no se puede comprobar, o ligado a un sistema retirado | Retirados en la revisión (indicar el motivo y cómo se comprobó) |
+| Roto, sin actividad en 12 meses y sin excepción aplicable, o ligado a un sistema retirado | Retirados en la revisión (indicar el motivo y cómo se comprobó) |
 
 Si el repo aún no tiene `DELETED.md`, crearlo con las secciones anteriores la primera vez que se retire un proyecto.
 
 ## Mantenimiento periódico
 
 - **Semanal:** una comprobación compartida por todas las listas revisa cada lunes todos los enlaces del README desde España (muchas webs oficiales no responden a los runners de GitHub) y mantiene abierta una sola issue «Dead links» con los que siguen fallando en una segunda pasada cinco minutos después. Corregir esos enlaces. Un enlace caído no demuestra por sí solo que el proyecto esté roto. Si un enlace no tiene arreglo, su entrada se revisa con los criterios de «Permanencia» de `CLAUDE.md`. Si hay que retirarla, entra en una propuesta de retirada, que Sergio aprueba antes de moverla a `DELETED.md`. La issue se cierra sola en la siguiente ejecución limpia.
-- **Trimestral:** Revisar las entradas con más de 3 años sin commits en la rama por defecto con los criterios de «Permanencia» de `CLAUDE.md`: las archivadas, rotas, sustituidas por una entrada mantenida o ligadas a un sistema retirado se retiran; las demás se quedan si tienen reputación, o si no la tienen pero se comprueba que funcionan (ejecutándolas, cotejándolas con el servicio que consumen o cotejando sus datos con la fuente oficial). La propuesta de retiradas se aprueba antes de tocar `DELETED.md`. Refrescar insignias (`gather-metadata.sh` + `transform-readme.py`). Comprobar si hay repos recién archivados:
+- **Trimestral:** Listar las entradas archivadas y las que no tengan ningún commit en la rama por defecto en los últimos 12 meses. Aplicar «Permanencia» de `CLAUDE.md`. Retirar las archivadas, desaparecidas, rotas, sustituidas por otra entrada mantenida o ligadas a un sistema retirado. De las demás sin actividad, conservar solo las que cumplan una de estas dos condiciones.
+  - Las publica un organismo oficial y siguen dando soporte a un sistema en servicio.
+  - Tienen uso extendido (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), se ha comprobado que funcionan hoy y ninguna entrada mantenida de la lista hace lo mismo.
+
+  Justificar cada excepción en la PR. En caso de duda, retirar la entrada. Obtener la aprobación de Sergio antes de tocar `DELETED.md`. Refrescar insignias (`gather-metadata.sh` + `transform-readme.py`). Comprobar si hay repos recién archivados:
+
   ```bash
   grep -oE 'https://github\.com/[^/)]+/[^/)]+' README.md | sort -u | while read url; do
     repo="${url#https://github.com/}"
@@ -79,7 +84,7 @@ Si el repo aún no tiene `DELETED.md`, crearlo con las secciones anteriores la p
     [ "$archived" = "true" ] && echo "ARCHIVADO: $repo"
   done
   ```
-  Los archivados entran en esa misma propuesta y pasan a `DELETED.md` cuando se aprueba. Una entrada más reciente que resulta rota, ligada a un sistema retirado o sustituida por una entrada mantenida entra en una propuesta en cuanto se detecta: el filtro de 3 años solo marca cuándo se revisa la antigüedad.
+  Los archivados entran en esa misma propuesta y pasan a `DELETED.md` cuando se aprueba. Una entrada más reciente que resulta rota, ligada a un sistema retirado o sustituida por una entrada mantenida entra en una propuesta en cuanto se detecta.
 
 ## Herramientas
 

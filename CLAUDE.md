@@ -53,16 +53,19 @@ Las insignias se generan automáticamente con `scripts/transform-readme.py`. Par
 
 ## Mínimo para entrar: rechazo directo
 
-La lista recoge software con recorrido. Una PR que propone un repositorio sin estrellas ni historia se cierra sin más revisión. Se rechaza si, el día que se abre la PR, el repositorio cumple **cualquiera** de estas condiciones:
+La lista recoge software con recorrido. Se cierra la PR sin más revisión si, el día en que se abre, el repositorio cumple **cualquiera** de estas condiciones.
 
 - Tiene **menos de 5 estrellas**.
 - Tiene **menos de 3 meses**. Cuenta la fecha del primer commit; si el autor lo movió desde otro repositorio, cuenta la del original.
+- No tiene **ningún commit en la rama por defecto en los últimos 12 meses**.
 - Es **un volcado**: uno o dos commits del mismo día, o una copia de los datos de otra web sin el código que los genera.
 
-La única excepción es el software publicado por un organismo oficial (un ministerio, una comunidad autónoma, un ayuntamiento, `ctt-gob-es`): entra aunque sea nuevo.
+El software publicado por un organismo oficial (un ministerio, una comunidad autónoma, un ayuntamiento, `ctt-gob-es`) solo está exento del mínimo de estrellas y de los 3 meses de historia. También necesita un commit en la rama por defecto en los últimos 12 meses.
 
 ```bash
 gh api repos/<owner>/<repo> --jq '{estrellas: .stargazers_count, creado: .created_at}'
+# Fecha del último commit en la rama por defecto.
+gh api "repos/<owner>/<repo>/commits?per_page=1" --jq '.[0].commit.committer.date'
 # Fecha del primer commit: la última página de commits, de uno en uno.
 # Las dos llamadas leen el mismo SHA, así un commit nuevo no mueve la última página.
 # Para con error si una llamada falla, si hay más páginas sin enlace a la última o si no sale una fecha,
@@ -86,6 +89,10 @@ Respuesta al cerrar, en pocas líneas y sin pedir estrella:
 
 > Gracias por la propuesta. La cierro porque el repositorio todavía no llega al mínimo de la lista: 5 estrellas y 3 meses de historia. Lo que falta: <las estrellas, la historia o las dos cosas>. Hoy tiene <N> estrellas y su primer commit es del <fecha>. Cuando llegue al mínimo, vuelve a mandarlo y lo miro.
 
+Si no ha habido actividad en los últimos 12 meses, indica la fecha del último commit.
+
+> Gracias por la propuesta. La cierro porque no hay ningún commit en la rama por defecto en los últimos 12 meses. El último es del <fecha>. Cuando se retome el proyecto, vuelve a mandarlo y lo miro.
+
 Si el motivo es que copia los datos de otro sitio sin el código que los genera, dilo en su lugar:
 
 > Gracias por la propuesta. La cierro porque el repositorio es una copia de datos publicados en otro sitio, sin el código que los genera, y la lista no recoge copias de datos sin ese código. Si publicas ese código, vuelve a mandarlo y lo miro.
@@ -107,23 +114,19 @@ Si pasa el mínimo, comprobar:
 
 ## Permanencia: qué se queda y qué se retira
 
-Se queda lo que funciona y no tiene un sustituto mantenido en la lista. La reputación decide quién tiene que demostrar qué. Nada se retira sin que Sergio lo apruebe.
+Para quedarse hace falta un commit en la rama por defecto en los últimos 12 meses, salvo en los dos casos que se indican abajo. Nada se retira sin que Sergio lo apruebe.
 
-- **Archivado o en solo lectura**: se retira siempre.
+- **Archivado, en solo lectura o desaparecido**: se retira siempre.
 - **Roto**: se retira, tenga la edad que tenga. Hay que enseñar el fallo: ejecutar el proyecto, comprobar que el servicio que consume ya no responde como espera o, si es un dataset, cotejar sus datos con la fuente oficial y señalar dónde no coinciden.
-- **Sustituido**: si otra entrada mantenida de la lista hace lo mismo, la vieja se retira aunque tenga reputación. Va a `DELETED.md` con el enlace a la que la sustituye.
+- **Sustituido**: si otra entrada mantenida de la lista hace lo mismo, la vieja se retira. Va a `DELETED.md` con el enlace a la que la sustituye.
 - **Sirve a un sistema retirado**: se retira aunque sea oficial.
-- **Viejo**: más de 3 años sin commits en la rama por defecto (no `pushed_at`, que las ramas de bots rejuvenecen). Si no es ninguno de los casos anteriores:
-  - **con reputación**, se queda mientras no se demuestre que está roto;
-  - **sin reputación**, se queda solo si se comprueba que funciona hoy, ejecutándolo, cotejándolo con el servicio que consume o, si es un dataset, cotejando sus datos con la fuente oficial. Si no se puede comprobar, se retira.
+- **Sin commits en la rama por defecto en los últimos 12 meses**. Se retira. Mira la fecha del último commit de esa rama porque las ramas de bots pueden actualizar `pushed_at`. Las dos únicas excepciones se aplican cuando no se da ninguno de los casos anteriores.
+  - Lo publica un **organismo oficial** y sigue dando soporte a un sistema en servicio.
+  - Tiene **uso extendido** (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), se ha comprobado que funciona hoy y ninguna entrada mantenida de la lista hace lo mismo. Para comprobarlo, ejecútalo o contrástalo con el servicio o los datos que utiliza.
 
-Reputación es una de estas tres cosas:
+Busca un sucesor mantenido antes de retirar una entrada por inactividad. Si cumple el mínimo para entrar, sustitúyela y enlaza el sucesor en `DELETED.md`. Justifica en la PR cada excepción que mantengas. En caso de duda, retira la entrada.
 
-- lo publica un organismo oficial;
-- lo publica una organización conocida (rOpenSpain, Civio, Datadista, BSC/AINA…);
-- tiene uso real visible: estrellas, forks, o descargas o dependientes en su registro (PyPI, npm, Packagist, RubyGems, CRAN, NuGet, crates.io). No hay un número fijo: se juzga caso a caso.
-
-La revisión es trimestral. Lista las entradas archivadas y las que llevan más de 3 años sin commits, y revisa cada una con estos criterios; la tabla con la propuesta se le enseña a Sergio antes de mover nada a `DELETED.md`. Una entrada más reciente que resulta rota, ligada a un sistema retirado o sustituida por una entrada mantenida entra en una propuesta en cuanto se detecta. El filtro de 3 años solo marca cuándo se revisa la antigüedad.
+La revisión es trimestral. Lista las entradas archivadas y las que no tienen ningún commit en la rama por defecto en los últimos 12 meses. Revisa cada una con estos criterios y enseña la tabla con la propuesta a Sergio antes de mover nada a `DELETED.md`. Si una entrada está rota, sirve a un sistema retirado o tiene un sustituto mantenido en la lista, propón retirarla en cuanto lo detectes.
 
 ## Pull requests y contribuciones
 

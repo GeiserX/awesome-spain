@@ -8,9 +8,16 @@ Gracias por tu interés en contribuir. Esta selección crece gracias a la comuni
 
 - Asegúrate de que el proyecto es **open source** y tiene un repositorio público.
 - El proyecto debe **dar soporte específico a España** o incluir funcionalidades relevantes para usuarios en España.
-- El repositorio debe tener **al menos 5 estrellas y 3 meses de historia**. Las PRs que proponen un repositorio por debajo de ese mínimo se cierran sin revisión; vuelve a proponerlo cuando lo alcance. Tampoco entran los volcados: uno o dos commits del mismo día, o una copia de los datos de otra web sin el código que los genera. El software de organismos oficiales queda exento.
+- El repositorio debe tener **al menos 5 estrellas y 3 meses de historia**. Solo el software de organismos oficiales está exento de estos dos requisitos.
+- En todos los casos debe haber **un commit en la rama por defecto en los últimos 12 meses**. Si no se cumple el mínimo, cerramos la PR sin revisión. Puedes volver a proponer el proyecto cuando lo cumpla.
+- No se admiten proyectos con solo uno o dos commits del mismo día ni copias de datos de otra web sin el código que los genera.
 - El proyecto debe **funcionar hoy** y no estar archivado. Si consume un servicio español, que siga funcionando contra él; si no consume ninguno (un validador de DNI, un lector de cuadernos AEB, un dataset), que su lógica o sus datos sigan siendo correctos.
-- **Qué se retira**: lo archivado; lo que ya no funciona, tenga la edad que tenga; lo que ya ha sido sustituido por otra entrada mantenida de la lista, aunque tenga reputación (pasa a `DELETED.md` con el enlace a su sucesora); lo que sirve a un sistema retirado, aunque sea oficial; y lo que lleva más de 3 años sin commits en su rama por defecto sin tener reputación (un organismo oficial o una organización conocida detrás, o uso real visible), salvo que se compruebe que sigue funcionando (ejecutándolo, cotejándolo con el servicio que consume o cotejando sus datos con la fuente oficial).
+- **Qué se retira**. Retiramos los repositorios archivados o desaparecidos, los proyectos que ya no funcionan y los que sirven a sistemas retirados, aunque sean oficiales. Si otra entrada mantenida de la lista hace lo mismo, la anterior pasa a `DELETED.md` con el enlace a su sucesora.
+- Si no hay ningún commit en la rama por defecto en los últimos 12 meses, retiramos la entrada salvo en dos casos que solo se aplican a proyectos ya incluidos.
+  - Lo publica un organismo oficial y sigue dando soporte a un sistema en servicio.
+  - Tiene uso extendido (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), hemos comprobado que funciona hoy y ninguna entrada mantenida de la lista hace lo mismo.
+
+  En caso de duda, retiramos la entrada.
 - Cada entrada debe seguir el formato: `- [Nombre](URL) - Descripción breve que empieza en mayúscula y termina con punto.`
 - Añade la entrada en **orden alfabético** dentro de la categoría correspondiente.
 - Comprueba que no hay **duplicados** ni errores tipográficos.
