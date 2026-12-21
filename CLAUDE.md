@@ -62,10 +62,10 @@ La lista recoge software con recorrido. Se cierra la PR sin más revisión si, e
 
 El software publicado por un organismo oficial (un ministerio, una comunidad autónoma, un ayuntamiento, `ctt-gob-es`) solo está exento del mínimo de estrellas y de los 3 meses de historia. También necesita un commit en la rama por defecto en los últimos 12 meses.
 
+Para comprobar la actividad, busca en el historial de la rama por defecto un commit fechado entre la fecha de apertura de la PR menos 12 meses y el momento de abrirla, incluidos ambos extremos. Usa la fecha del committer. Si el último commit cae fuera del plazo, revisa los anteriores antes de rechazar la propuesta. Para un alta directa, cuenta los 12 meses desde la fecha de alta hacia atrás.
+
 ```bash
 gh api repos/<owner>/<repo> --jq '{estrellas: .stargazers_count, creado: .created_at}'
-# Fecha del último commit en la rama por defecto.
-gh api "repos/<owner>/<repo>/commits?per_page=1" --jq '.[0].commit.committer.date'
 # Fecha del primer commit: la última página de commits, de uno en uno.
 # Las dos llamadas leen el mismo SHA, así un commit nuevo no mueve la última página.
 # Para con error si una llamada falla, si hay más páginas sin enlace a la última o si no sale una fecha,
