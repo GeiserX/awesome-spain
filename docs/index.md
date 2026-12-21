@@ -52,9 +52,13 @@ hide:
 ## Cómo se mantiene la lista
 
 - Entra el software que da soporte a España, no el software hecho por alguien español. Los criterios completos están en [contributing.md](https://github.com/GeiserX/awesome-spain/blob/main/contributing.md).
-- Un proyecto archivado se retira sin más. Uno que no lo está se retira cuando deja de funcionar, y hay que poder enseñar el fallo; la falta de commits recientes no lo retira. También salen los repos borrados o renombrados, los que su autor da por abandonados, los sustituidos por otro proyecto y los que no cumplen los criterios.
+- Para entrar hace falta un commit en la rama por defecto en los últimos 12 meses, también en los proyectos oficiales. Cada trimestre revisamos las entradas archivadas y las que no tienen ningún commit en esa rama en los últimos 12 meses.
+- Retiramos los repositorios archivados, en solo lectura o desaparecidos, los proyectos que ya no funcionan, los que sirven a sistemas retirados y los que otra entrada mantenida ya sustituye. Si un repositorio cambia de nombre, actualizamos el enlace.
+- Por falta de actividad retiramos la entrada salvo en dos casos. En caso de duda, la retiramos.
+    - La publica un organismo oficial y sigue dando soporte a un sistema en servicio.
+    - Tiene uso extendido (unas 100 estrellas o más, o descargas o dependientes reales en su registro de paquetes), hemos comprobado que funciona hoy y ninguna entrada mantenida de la lista hace lo mismo.
 - Los proyectos retirados quedan en [DELETED.md](https://github.com/GeiserX/awesome-spain/blob/main/DELETED.md) con su motivo, para no volver a añadirlos por error.
-- La integración continua comprueba el formato, el orden alfabético y las insignias en cada cambio ([awesome-lint-extra](https://github.com/GeiserX/awesome-lint-extra)). Cada mes se revisan los enlaces rotos que encuentra lychee y cada trimestre se buscan repos recién archivados. La guía de los mantenedores es [MAINTENANCE.md](https://github.com/GeiserX/awesome-spain/blob/main/MAINTENANCE.md).
+- La integración continua comprueba el formato, el orden alfabético y las insignias en cada cambio ([awesome-lint-extra](https://github.com/GeiserX/awesome-lint-extra)). Cada mes se revisan los enlaces rotos que encuentra lychee. La guía de los mantenedores es [MAINTENANCE.md](https://github.com/GeiserX/awesome-spain/blob/main/MAINTENANCE.md).
 
 ## Herramientas y descuentos útiles
 
