@@ -10,6 +10,7 @@ repo_url = "https://github.com/GeiserX/awesome-spain"
 repo_name = "GeiserX/awesome-spain"
 strict = true
 extra_css = ["stylesheets/theme.css"]
+extra_javascript = ["javascripts/outbound-telemetry.js"]
 exclude_docs = """
 [A-Z]*.md
 design/
