@@ -11,7 +11,8 @@
     "freshminers.com", "seeedstudio.com", "buymeacoffee.com",
   ];
   const match = (h) => HOSTS.some((d) => h === d || h.endsWith("." + d));
-  document.addEventListener("click", (e) => {
+  const handle = (e) => {
+    if (e.type === "auxclick" && e.button !== 1) return;
     const t = e.target instanceof Element ? e.target : e.target?.parentElement;
     const a = t?.closest("a[href]");
     if (!a) return;
@@ -30,5 +31,7 @@
     } catch {
       /* ignore */
     }
-  }, { capture: true, passive: true });
+  };
+  document.addEventListener("click", handle, { capture: true, passive: true });
+  document.addEventListener("auxclick", handle, { capture: true, passive: true });
 })();
