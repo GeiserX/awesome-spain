@@ -28,6 +28,10 @@ https://www.holded.com/
 # navegador reciben 200 (redirige a /es/). Comprobado a mano el 2026-12-21.
 ^https://datos\.gob\.es/$
 
+# i-DE (Iberdrola Distribución): Akamai devuelve 503 estático a clientes
+# automatizados (lychee y curl), pero el portal oficial sigue activo.
+^https://www\.i-de\.es/?$
+
 # Movidos aquí desde los --exclude del antiguo trabajo links de main.yml, para
 # que las dos comprobaciones de enlaces se salten los mismos hosts.
 img\.shields\.io

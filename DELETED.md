@@ -54,6 +54,7 @@ Estas entradas van con `owner/repo` entre comillas invertidas y no como enlace, 
 - `myTselection/Carbu_com` - Integración HACS con los precios reales de combustible (gasolina, diésel, GLP) en España. Repo eliminado junto con toda la cuenta del usuario.
 - `d3stroya/virgulayapp-curriculos` - Currículos LOMLOE de todas las CCAA en formato JSON (Infantil, Primaria, ESO, Bachillerato). Repo eliminado o privado (GitHub devuelve 404).
 - `AjuntamentdeBarcelona/bustia-etica-bcn` - Buzón ético digital del Ajuntament de Barcelona. Repo eliminado o privado (GitHub devuelve 404).
+- `JardiMargalefAgusti/holded-mcp-server` - Servidor MCP para gestionar facturas, presupuestos, oportunidades comerciales y control horario en Holded. Repo eliminado o privado (GitHub devuelve 404).
 
 ## Abandonados (confirmado por el autor)
 
